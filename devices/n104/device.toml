@@ -11,6 +11,7 @@ model_numbers = ["A2111", "A2223", "A2221"]
 dt_compatible = ["apple,n104"]
 
 [match.dfu]
+# Both IDs observed on an iPhone 11 in DFU (docs/bring-up/a13.md).
 chip = 0x8030
 board = 0x04
 
